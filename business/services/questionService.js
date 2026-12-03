@@ -18,10 +18,10 @@ function shuffleArray(array) {
 // Menutup fungsi shuffleArray
 }
 
-// Membuat fungsi layanan untuk mengambil 10 soal acak sekaligus mengacak kartunya
+// Membuat fungsi layanan untuk mengambil seluruh soal acak sekaligus mengacak kartunya
 async function getRandomizedQuestions(level) {
-  // Meminta maksimal 10 soal acak sesuai level dari Data Layer
-  const rows = await questionRepository.findRandomByLevel(Number(level), 10);
+  // Meminta seluruh soal acak sesuai level dari Data Layer tanpa batas jumlah
+  const rows = await questionRepository.findRandomByLevel(Number(level));
   // Memetakan ulang setiap baris data soal dari database
   return rows.map((row) => {
     // Memastikan kolom JSON cards berbentuk array JavaScript

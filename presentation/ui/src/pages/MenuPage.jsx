@@ -92,5 +92,5 @@ export default function MenuPage({ onSelectLevel, onOpenRanking }) {
     </section>
   // Menutup blok return JSX
   );
-// Menutup komponen MainMenuPage
+// Menutup komponen MenuPage
 }
